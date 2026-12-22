@@ -22,6 +22,7 @@
     section#login{
         width: 90vw;
         height: 90vh;
+        color: rgb(207, 241, 230);
     }
 
     section#login > div#imagem{
@@ -35,20 +36,42 @@
         height: 100%;
         width: 60%;
         float: right;
+        background-color: #131C2B;
    }
    div#formulario > p{
     text-align: center;
     font-size: 15px;
+    
+   }
+   div#formulario input{
+    background-color: #3d4f66;
+    border-color: #fdf3f3;
+    color: rgb(255, 255, 255);
    }
 
    div#formulario input#botao{
+    background-color: #14345a;
+    color: white;
     transition: 0.4s;
     transition-timing-function: ease;
     cursor: pointer;
    }
    div#formulario input#botao:hover{
+    background-color: rgb(104, 136, 224);
+    box-shadow: -2px 2px 3px rgba(248, 63, 63, 0.548);
     transition: 0.4s;
     transition-timing-function: ease;
+   }
+
+   i#ico{
+    color: rgb(207, 241, 230);;
+   }
+   a#esq{
+    color: rgb(207, 241, 230);;
+    text-decoration: none;
+   }
+   a#esq:hover{
+    color: rgba(255, 0, 0, 0.568);
    }
 }
 
@@ -62,6 +85,7 @@
 
     section#login{
         width: 980px;
+        color: rgb(207, 241, 230);
         box-shadow: 0px 0px 50px rgba(252, 0, 0, 0.74);
     }
 
@@ -76,21 +100,43 @@
         height: 100%;
         width: 45%;
         float: right;
-        background-color: #7938a3;
+        background-color: #131C2B;
    }
+   
 
      div#formulario > p{
     text-align: center;
     font-size: 16px;
    }
 
-   div#formulario input#botao{
-       transition: 0.4s;
-       transition-timing-function: ease;
-       cursor: pointer;
+   div#formulario input{
+    background-color: #3d4f66;
+    border-color: #fdf3f3;
+    color: white;
    }
-   div#formulario input#botao:hover{
+
+   div#formulario input#botao{
+    background-color: #14345a;
+    color: white;
     transition: 0.4s;
     transition-timing-function: ease;
+    cursor: pointer;
+   }
+   div#formulario input#botao:hover{
+    background-color: rgb(104, 136, 224);
+    box-shadow: -2px 2px 3px rgba(248, 63, 63, 0.548);
+    transition: 0.4s;
+    transition-timing-function: ease;
+   }
+
+   i#ico{
+     color: rgb(207, 241, 230);
+   }
+    a#esq{
+    color: rgb(207, 241, 230);;
+    text-decoration: none;
+   }
+   a#esq:hover{
+    color: rgba(255, 0, 0, 0.568);
    }
 }
