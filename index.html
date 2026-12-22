@@ -13,7 +13,7 @@
     <main>
         <section id="login">
             <div id="imagem">
-                FOTO
+            
             </div>
             <div id="formulario">
                 <h1>Seja Bem-Vindo</h1>
@@ -22,28 +22,31 @@
                 <form action="login.php" method="post" autocomplete="on">
                     <div class="campo">
                         <p>
-                            <label for="imail">E-mail:</label>
+                            <i id="ico" class="material-icons md-20">account_circle</i>
                             <input type="email" autocomplete="email" name="mail" id="imail" required maxlength="35"
                             placeholder="InsiraSeu@email.com">
-                            <i id="ico" class="material-icons md-39">account_circle</i>
                          </p>
                     </div>
 
                     <div class="campo">
                         <p>
-                            <label for="isenha">Senha:</label>
+                            <i id="ico" class="material-icons md-39">vpn_key</i>
                             <input type="password" name="senha" id="isenha"
                              required placeholder="Senha" minlength="8" autocomplete="current-password">
-
-                            <i id="ico" class="material-icons md-39">vpn_key</i>
                         </p>
                     </div>
 
                     <p>
                         <input id="botao" type="submit" value="Entrar">
                     </p>
-                    <a id="esquece" href="#">Esqueceu a senha?</a>
+                    <div class="esquece">
+                        <p>
+                            <i id="icoE" class="material-icons md-39">mail</i>
+                           <a id="esq" href="#">Esqueceu a senha?</a>
+                        </p>
+                    </div>
                 </form>
+
                 
             </div>
         </section>

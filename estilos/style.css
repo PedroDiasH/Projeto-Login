@@ -64,26 +64,54 @@ div#formulario > p{
     text-align: center;
     font-size: 10px;
     font-weight: 600;
-    text-shadow: -1px -1px 0px rgba(181, 4, 235, 0.541);
+    text-shadow: -1px -1px 0px rgba(0, 0, 0, 0.432);
     margin-bottom: 20px;
 }
+
 
 div#formulario > form{
     font-size: 24px;
     margin-left: 30px;
-}
-div#formulario input#botao{
-    width: 230px;
-    height: 30px;
-    font-weight: bold;
-    background-color: rgb(245, 179, 231);
+    align-items: center;
 }
 
 i#ico{
-    color: rgba(94, 36, 105, 0.973);
+    color: rgba(54, 21, 61, 0.973);
+    font-size: 1.3em;
+}
+div.campo input{
+    border: 2px solid rgba(181, 4, 235, 0.54);
+    background-color: #ebd6f8;
+    border-radius: 5px;
+    font-size: 0.8em;
+    height: 100%;
+    width: calc(100% - 80px);
+    transform: translateY(-5px);
 }
 
-a#esquece{
-    font-size: 12px;
-    color: rgb(37, 18, 105);
+div#formulario input#botao{
+    width: 200px;
+    height: 30px;
+    font-weight: bold;
+    background-color: rgb(245, 179, 231);
+    border-radius: 10px;
+    border: none;
+    margin-left: 22px;
+}
+div#formulario input#botao:hover{
+    background-color: #dca7ff;
+    box-shadow: -2px 2px 3px rgba(0, 0, 0, 0.548);
+   
+}
+
+div.esquece{
+    display: block;
+    margin-left: 40px;
+}
+i#icoE{
+    font-size: 0.6em;
+}
+a#esq{
+    font-size: 0.7em;
+    color: rgb(37, 18, 105)
 }
