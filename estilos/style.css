@@ -30,13 +30,16 @@ section#login{
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
-    background-color: white;
+    
     width: 300px;
     height: 600px;
     border-radius: 20px;
     overflow: hidden;
 
     box-shadow: 0px 0px 8px rgb(20, 147, 231);
+
+    transition: width 1s, height 1s;
+    transition-timing-function: ease;
 }
 
 section#login > div#imagem{
@@ -51,4 +54,36 @@ section#login > div#formulario{
     display: block;
     height: 250px;
     background-color: #7938a3;
+}
+
+div#formulario > h1{
+    text-align: center;
+    margin-bottom: 10px;
+}
+div#formulario > p{
+    text-align: center;
+    font-size: 10px;
+    font-weight: 600;
+    text-shadow: -1px -1px 0px rgba(181, 4, 235, 0.541);
+    margin-bottom: 20px;
+}
+
+div#formulario > form{
+    font-size: 24px;
+    margin-left: 30px;
+}
+div#formulario input#botao{
+    width: 230px;
+    height: 30px;
+    font-weight: bold;
+    background-color: rgb(245, 179, 231);
+}
+
+i#ico{
+    color: rgba(94, 36, 105, 0.973);
+}
+
+a#esquece{
+    font-size: 12px;
+    color: rgb(37, 18, 105);
 }
