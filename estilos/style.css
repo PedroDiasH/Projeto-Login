@@ -84,6 +84,7 @@ div.campo input{
     background-color: #ebd6f8;
     border-radius: 5px;
     font-size: 0.8em;
+    text-indent: 3px;
     height: 100%;
     width: calc(100% - 80px);
     transform: translateY(-5px);

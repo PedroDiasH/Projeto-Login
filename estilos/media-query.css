@@ -47,6 +47,7 @@
     background-color: #3d4f66;
     border-color: #fdf3f3;
     color: rgb(255, 255, 255);
+    text-indent: 7px;
    }
 
    div#formulario input#botao{
@@ -113,6 +114,7 @@
     background-color: #3d4f66;
     border-color: #fdf3f3;
     color: white;
+    text-indent: 7px;
    }
 
    div#formulario input#botao{
